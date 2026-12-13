@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MoodSync – Emotion Based Music Recommender</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="logo">🎧 Mood<span>Sync</span></div>
+  <p class="tag">Tell us how you feel. We'll find the soundtrack.</p>
+</header>
+
+<main>
+  <section class="card" id="input">
+    <h2>How are you feeling right now?</h2>
+    <textarea id="text" rows="3" placeholder="e.g. I'm so excited, my exam went really well 😄"></textarea>
+    <button id="analyze" class="primary">Detect my mood</button>
+    <p class="or">or pick a mood directly</p>
+    <div id="chips" class="chips"></div>
+  </section>
+
+  <section class="card hidden" id="result">
+    <div class="mood-head">
+      <div id="emoji" class="big">😄</div>
+      <div>
+        <h2 id="moodName">Happy</h2>
+        <p id="moodDesc"></p>
+      </div>
+    </div>
+    <div id="bars" class="bars"></div>
+    <div class="filters">
+      <label>Language
+        <select id="lang"><option value="all">All</option><option>English</option><option>Hindi</option><option>Telugu</option><option>Instrumental</option></select>
+      </label>
+      <label>Energy
+        <select id="energy"><option value="any">Any</option><option value="low">Low</option><option value="mid">Medium</option><option value="high">High</option></select>
+      </label>
+      <label>Show
+        <select id="view"><option value="rec">Recommendations</option><option value="fav">My favourites</option></select>
+      </label>
+    </div>
+    <ul id="songs" class="songs"></ul>
+  </section>
+
+  <section class="card" id="history">
+    <h2>Your mood journal</h2>
+    <div id="stats" class="bars"></div>
+    <ul id="log" class="log"></ul>
+    <button id="clear" class="ghost">Clear history</button>
+  </section>
+</main>
+
+<footer>MoodSync · PBL Project · Narsimha Reddy Engineering College</footer>
+<script src="app.js"></script>
+</body>
+</html>
